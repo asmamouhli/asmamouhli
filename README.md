@@ -1,97 +1,227 @@
 
 <div align="center">
 
-# Asma Mouhli
+<img src="./banner.svg" width="100%" alt="Asma Mouhli — AI & Data"/>
 
-### Artificial Intelligence & Data Student
-
-**Ynov Campus Lyon · France**
-
-*Exploring intelligence, understanding data and creating meaningful solutions.*
-
-[![English](https://img.shields.io/badge/English-7C3AED?style=for-the-badge)](https://github.com/asmamouhli/asmamouhli/blob/main/README.md)
-[![Français](https://img.shields.io/badge/Français-2563EB?style=for-the-badge)](https://github.com/asmamouhli/asmamouhli/blob/main/README.fr.md)
+[🇬🇧 English](./README.md) &nbsp; • &nbsp; [🇫🇷 Français](./README.fr.md)
 
 </div>
 
----
+## 01 — Profile
 
-## ✦ About Me
+> Exploring intelligence. Engineering possibilities.
 
-I'm an **Artificial Intelligence & Data student at Ynov Campus Lyon**, passionate about intelligent systems and the potential of data to solve complex problems.
+I'm **Asma Mouhli**, an Artificial Intelligence & Data student at **Ynov Campus Lyon, France**.
 
-I am particularly interested in artificial intelligence, machine learning, conversational AI and AI agents.
+My interest in artificial intelligence goes beyond using existing technologies. I want to understand the mechanisms behind intelligent systems, how they learn, how they interact and how they can solve complex problems.
 
-Driven by curiosity and analytical thinking, I enjoy understanding how technologies work, exploring new approaches and transforming ideas into practical solutions.
+I am particularly interested in conversational AI, AI agents, machine learning and data science.
 
-## ✦ Technical Skills
+My approach combines analytical thinking, technical curiosity and continuous learning.
+
+## 02 — Technical Stack
 
 Technologies I have worked with or am currently learning.
 
-### AI & Data
+### Artificial Intelligence & Data
 
-![Python](https://img.shields.io/badge/Python-EFF6FF?style=for-the-badge&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-EDE9FE?style=for-the-badge)
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python"/><br/>
+<b>Python</b>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="48" height="48" alt="SQL"/><br/>
+<b>SQL</b>
+</td>
+</tr>
+</table>
 
 ### Programming Languages
 
-![C](https://img.shields.io/badge/C-EFF6FF?style=for-the-badge&logo=c&logoColor=00599C)
-![Java](https://img.shields.io/badge/Java-FFF1E6?style=for-the-badge&logo=openjdk&logoColor=E76F00)
-![Kotlin](https://img.shields.io/badge/Kotlin-F3E8FF?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![PHP](https://img.shields.io/badge/PHP-EDE9FE?style=for-the-badge&logo=php&logoColor=777BB4)
-![JavaScript](https://img.shields.io/badge/JavaScript-FEF9C3?style=for-the-badge&logo=javascript&logoColor=B59B00)
-![TypeScript](https://img.shields.io/badge/TypeScript-DBEAFE?style=for-the-badge&logo=typescript&logoColor=3178C6)
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="48" height="48"/><br/>
+<b>C</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" height="48"/><br/>
+<b>Java</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="48" height="48"/><br/>
+<b>Kotlin</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" height="48"/><br/>
+<b>PHP</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48"/><br/>
+<b>JavaScript</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48"/><br/>
+<b>TypeScript</b>
+</td>
+</tr>
+</table>
 
-### Web Development & APIs
+### Frontend & Backend
 
-![HTML5](https://img.shields.io/badge/HTML5-FFEDD5?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-EDE9FE?style=for-the-badge&logo=css&logoColor=663399)
-![React](https://img.shields.io/badge/React-CFFAFE?style=for-the-badge&logo=react&logoColor=0891B2)
-![FastAPI](https://img.shields.io/badge/FastAPI-CCFBF1?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Node.js](https://img.shields.io/badge/Node.js-DCFCE7?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express.js](https://img.shields.io/badge/Express.js-F1F5F9?style=for-the-badge&logo=express&logoColor=334155)
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" height="48"/><br/>
+<b>HTML5</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" height="48"/><br/>
+<b>CSS3</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48"/><br/>
+<b>React</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="48" height="48"/><br/>
+<b>FastAPI</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" height="48"/><br/>
+<b>Node.js</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="48" height="48"/><br/>
+<b>Express.js</b>
+</td>
+</tr>
+</table>
 
-### Databases
+### Database Systems
 
-![MySQL](https://img.shields.io/badge/MySQL-DBEAFE?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![MariaDB](https://img.shields.io/badge/MariaDB-FFF1E6?style=for-the-badge&logo=mariadb&logoColor=8B5E3C)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E0E7FF?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" height="48"/><br/>
+<b>MySQL</b>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" width="48" height="48"/><br/>
+<b>MariaDB</b>
+</td>
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" height="48"/><br/>
+<b>PostgreSQL</b>
+</td>
+</tr>
+</table>
 
-### Tools & Development Environments
+### Development Environment
 
-![Git](https://img.shields.io/badge/Git-FFEDD5?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-F1F5F9?style=for-the-badge&logo=github&logoColor=24292F)
-![Linux](https://img.shields.io/badge/Linux-FEF9C3?style=for-the-badge&logo=linux&logoColor=333333)
-![VS Code](https://img.shields.io/badge/VS_Code-DBEAFE?style=for-the-badge)
-![Android Studio](https://img.shields.io/badge/Android_Studio-DCFCE7?style=for-the-badge&logo=androidstudio&logoColor=15803D)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-E0E7FF?style=for-the-badge&logo=unrealengine&logoColor=334155)
+<table>
+<tr>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48"/><br/>
+<b>Git</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="48" height="48"/><br/>
+<b>GitHub</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="48" height="48"/><br/>
+<b>Linux</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48"/><br/>
+<b>VS Code</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="48" height="48"/><br/>
+<b>Android Studio</b>
+</td>
+<td align="center" width="100">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unrealengine/unrealengine-original.svg" width="48" height="48"/><br/>
+<b>Unreal Engine</b>
+</td>
+</tr>
+</table>
 
 ### Networking
 
-![Cisco](https://img.shields.io/badge/Cisco-CFFAFE?style=for-the-badge&logo=cisco&logoColor=049FD9)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-E0E7FF?style=for-the-badge)
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/cisco/049FD9" width="48" height="48"/><br/>
+<b>Cisco</b>
+</td>
+<td align="center" width="110">
+<br/>
+<b>TCP/IP</b>
+</td>
+</tr>
+</table>
 
-## ✦ Areas of Interest
+## 03 — Areas of Exploration
 
-| Artificial Intelligence | Data |
-| :--- | :--- |
-| Intelligent Systems | Data Science |
-| Machine Learning | Data Analysis |
-| Conversational AI | Data Engineering |
-| AI Agents | Data Processing |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-## ✦ Project Portfolio
+### Artificial Intelligence
 
-Discover my projects, technical explorations and practical implementations.
+- Intelligent Systems
+- Machine Learning
+- Conversational AI
+- AI Agents
 
-[![Explore my projects](https://img.shields.io/badge/Explore_my_projects-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asmamouhli?tab=repositories)
+</td>
+<td width="50%" valign="top">
+
+### Data
+
+- Data Science
+- Data Analytics
+- Data Engineering
+- Data Processing
+
+</td>
+</tr>
+</table>
+
+## 04 — Engineering Mindset
+
+```python
+class AsmaMouhli:
+
+    def __init__(self):
+        self.field = "Artificial Intelligence & Data"
+        self.values = [
+            "Curiosity",
+            "Analytical Thinking",
+            "Rigor",
+            "Innovation"
+        ]
+
+    def approach(self):
+        return "Understand. Experiment. Build. Improve."
+```
+
+## 05 — Project Portfolio
+
+A collection of practical projects, technical explorations and problem-solving experiences.
+
+[Explore my repositories →](https://github.com/asmamouhli?tab=repositories)
 
 ---
 
 <div align="center">
 
-**Curiosity · Knowledge · Innovation**
+**Curiosity drives discovery. Knowledge creates possibilities.**
 
-*Asma Mouhli — AI & Data*
+Asma Mouhli · AI & Data
 
 </div>
