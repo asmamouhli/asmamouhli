@@ -1,108 +1,142 @@
 
 <div align="center">
 
-# ASMA MOUHLI
+<img src="./banner.svg" width="100%" alt="Asma Mouhli — AI & Data"/>
 
-### Artificial Intelligence · Data · Innovation
+<br/>
 
-*Understanding intelligence. Exploring data. Building the future.*
-
-Ynov Campus Lyon, France
-
-[![English](https://img.shields.io/badge/English-6D28D9?style=flat-square)](README.md)
-[![Français](https://img.shields.io/badge/Français-6D28D9?style=flat-square)](README.fr.md)
+[English](README.md) &nbsp; • &nbsp; [Français](README.fr.md)
 
 </div>
 
----
+## 01 — Profile
 
-## 01 / About Me
+> Exploring intelligence. Engineering possibilities.
 
-I believe artificial intelligence is more than technology. It is a way to understand complex problems, uncover meaningful insights and create new possibilities.
+I'm **Asma Mouhli**, an Artificial Intelligence & Data student at **Ynov Campus Lyon, France**.
 
-As an **Artificial Intelligence & Data student at Ynov Campus Lyon**, I am developing my technical foundations while exploring the fascinating world of intelligent systems.
+My interest in artificial intelligence goes beyond using existing technologies. I want to understand the mechanisms behind intelligent systems, how they learn, how they interact and how they can solve complex problems.
 
-My curiosity drives me to understand not only how technologies work, but also why they work and how they can be used to solve real-world problems.
+I am particularly interested in conversational AI, AI agents, machine learning and data science.
 
-I am particularly interested in the intersection of artificial intelligence, data and human interaction.
+My approach combines analytical thinking, technical curiosity and continuous learning.
 
-## 02 / Technical Ecosystem
+## 02 — Technical Expertise
 
-Technologies I have worked with or am currently exploring.
+Technologies I have worked with or am currently learning.
 
-**Data & Programming**
+#### Artificial Intelligence & Data
 
-![Python](https://img.shields.io/badge/Python-242938?style=for-the-badge&logo=python&logoColor=FFD43B)
-![SQL](https://img.shields.io/badge/SQL-242938?style=for-the-badge)
-![C](https://img.shields.io/badge/C-242938?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![Java](https://img.shields.io/badge/Java-242938?style=for-the-badge&logo=openjdk&logoColor=F89820)
-![Kotlin](https://img.shields.io/badge/Kotlin-242938?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+<p>
+<img src="https://img.shields.io/badge/Python-171C2C?style=for-the-badge&logo=python&logoColor=FFD43B"/>
+<img src="https://img.shields.io/badge/SQL-171C2C?style=for-the-badge"/>
+</p>
 
-**Web Technologies**
+#### Programming Languages
 
-![HTML5](https://img.shields.io/badge/HTML5-242938?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-242938?style=for-the-badge&logo=css&logoColor=663399)
-![JavaScript](https://img.shields.io/badge/JavaScript-242938?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-242938?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![PHP](https://img.shields.io/badge/PHP-242938?style=for-the-badge&logo=php&logoColor=777BB4)
-![React](https://img.shields.io/badge/React-242938?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p>
+<img src="https://img.shields.io/badge/C-171C2C?style=for-the-badge&logo=c&logoColor=A8B9CC"/>
+<img src="https://img.shields.io/badge/Java-171C2C?style=for-the-badge&logo=openjdk&logoColor=F89820"/>
+<img src="https://img.shields.io/badge/Kotlin-171C2C?style=for-the-badge&logo=kotlin&logoColor=7F52FF"/>
+<img src="https://img.shields.io/badge/PHP-171C2C?style=for-the-badge&logo=php&logoColor=8993BE"/>
+<img src="https://img.shields.io/badge/JavaScript-171C2C?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/TypeScript-171C2C?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
+</p>
 
-**Backend & API Development**
+#### Frontend & Backend
 
-![FastAPI](https://img.shields.io/badge/FastAPI-242938?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Node.js](https://img.shields.io/badge/Node.js-242938?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Express.js](https://img.shields.io/badge/Express.js-242938?style=for-the-badge&logo=express&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/HTML5-171C2C?style=for-the-badge&logo=html5&logoColor=E34F26"/>
+<img src="https://img.shields.io/badge/CSS3-171C2C?style=for-the-badge&logo=css&logoColor=663399"/>
+<img src="https://img.shields.io/badge/React-171C2C?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/FastAPI-171C2C?style=for-the-badge&logo=fastapi&logoColor=009688"/>
+<img src="https://img.shields.io/badge/Node.js-171C2C?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E"/>
+<img src="https://img.shields.io/badge/Express.js-171C2C?style=for-the-badge&logo=express&logoColor=FFFFFF"/>
+</p>
 
-**Database Systems**
+#### Database Systems
 
-![MySQL](https://img.shields.io/badge/MySQL-242938?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![MariaDB](https://img.shields.io/badge/MariaDB-242938?style=for-the-badge&logo=mariadb&logoColor=C0765A)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-242938?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+<p>
+<img src="https://img.shields.io/badge/MySQL-171C2C?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
+<img src="https://img.shields.io/badge/MariaDB-171C2C?style=for-the-badge&logo=mariadb&logoColor=C0765A"/>
+<img src="https://img.shields.io/badge/PostgreSQL-171C2C?style=for-the-badge&logo=postgresql&logoColor=699ECA"/>
+</p>
 
-**Development Tools & Environments**
+#### Development Environment
 
-![Git](https://img.shields.io/badge/Git-242938?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-242938?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-242938?style=for-the-badge&logo=linux&logoColor=FCC624)
-![VS Code](https://img.shields.io/badge/VS_Code-242938?style=for-the-badge)
-![Android Studio](https://img.shields.io/badge/Android_Studio-242938?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-242938?style=for-the-badge&logo=unrealengine&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Git-171C2C?style=for-the-badge&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-171C2C?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Linux-171C2C?style=for-the-badge&logo=linux&logoColor=FCC624"/>
+<img src="https://img.shields.io/badge/VS_Code-171C2C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Android_Studio-171C2C?style=for-the-badge&logo=androidstudio&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/Unreal_Engine-171C2C?style=for-the-badge&logo=unrealengine&logoColor=FFFFFF"/>
+</p>
 
-**Networking**
+#### Networking
 
-![Cisco](https://img.shields.io/badge/Cisco-242938?style=for-the-badge&logo=cisco&logoColor=049FD9)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-242938?style=for-the-badge)
+<p>
+<img src="https://img.shields.io/badge/Cisco-171C2C?style=for-the-badge&logo=cisco&logoColor=049FD9"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-171C2C?style=for-the-badge"/>
+</p>
 
-## 03 / Research & Learning Interests
+## 03 — Areas of Exploration
 
-| Domain | Focus |
-| :--- | :--- |
-| Artificial Intelligence | Intelligent systems and problem-solving |
-| Machine Learning | Learning from data and predictive models |
-| Conversational AI | Natural human-AI interaction |
-| AI Agents | Autonomous and tool-using systems |
-| Data Science | Extracting knowledge from data |
-| Data Analytics | Understanding patterns and insights |
-| Data Engineering | Reliable data processing and architectures |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-## 04 / My Vision
+### Artificial Intelligence
 
-My ambition is to develop intelligent, reliable and meaningful solutions by combining artificial intelligence, data and engineering.
+- Intelligent Systems
+- Machine Learning
+- Conversational AI
+- AI Agents
 
-I value curiosity, analytical thinking, continuous learning and the ability to transform complex ideas into practical solutions.
+</td>
+<td width="50%" valign="top">
 
-## 05 / Project Portfolio
+### Data
 
-My repositories reflect my technical journey, practical work and growing understanding of intelligent technologies.
+- Data Science
+- Data Analytics
+- Data Engineering
+- Data Processing
 
-[![Explore my projects](https://img.shields.io/badge/Explore_my_projects-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asmamouhli?tab=repositories)
+</td>
+</tr>
+</table>
+
+## 04 — Engineering Mindset
+
+```python
+class AsmaMouhli:
+
+    def __init__(self):
+        self.field = "Artificial Intelligence & Data"
+        self.values = [
+            "Curiosity",
+            "Analytical Thinking",
+            "Rigor",
+            "Innovation"
+        ]
+
+    def approach(self):
+        return "Understand. Experiment. Build. Improve."
+```
+
+## 05 — Project Portfolio
+
+A collection of practical projects, technical explorations and problem-solving experiences.
+
+[Explore my repositories →](https://github.com/asmamouhli?tab=repositories)
 
 ---
 
 <div align="center">
 
-*Driven by curiosity. Inspired by intelligence. Focused on progress.*
+**Curiosity drives discovery. Knowledge creates possibilities.**
 
-**Asma Mouhli**
+Asma Mouhli · AI & Data
 
 </div>
