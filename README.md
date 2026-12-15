@@ -1,147 +1,147 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.svg" />
-  <img src="assets/banner-en-light.svg" width="1200" alt="Asma Mouhli — Étudiante en intelligence artificielle et données" />
+  <img src="assets/banner-en-light.svg" width="1200" alt="Asma Mouhli — Artificial Intelligence &amp; Data Student" />
 </picture>
 
-[Anglais](README.md) · [Français](README.fr.md)
+[English](README.md) · [Français](README.fr.md)
 
-Salut, je suis Asma
+# Hi, I'm Asma
 
-Je suis en deuxième année de licence Intelligence Artificielle et Données à Ynov Campus Lyon, où j'acquiers des bases solides en programmation, données et développement d'applications. J'aime comprendre le fonctionnement des systèmes et mettre mes connaissances en pratique à travers des projets concrets.
+I'm a **second-year Artificial Intelligence & Data bachelor's student at Ynov Campus Lyon**, building a foundation across programming, data and application development. I enjoy understanding how systems work and turning what I learn into practical projects.
 
-**Objectif : poursuivre en troisième année de ma licence en IA et données grâce à un stage en alternance débutant en septembre 2027.**
+**Goal: continue into year 3 of my AI & Data bachelor's degree through a work-study placement starting in September 2027.**
 
-## Première expérience professionnelle
+## First professional experience
 
-**Stage de développeur Kotlin · idIA Tech SAS**  
-Lyon, France · Télétravail  
-**1er novembre 2026 – 31 janvier 2027 · En cours, achèvement prévu le 31 janvier**
+**Kotlin Developer Intern · idIA Tech SAS**  
+Lyon, France · Remote  
+**November 1, 2026 – January 31, 2027 · Ongoing, expected completion January 31**
 
-Je contribue au développement d'une application professionnelle multiplateforme qui inclut un assistant IA.
+I contribute to a professional cross-platform application that includes an AI assistant.
 
-- **IA :** contributions aux fonctionnalités d'assistance, intégration des fonctionnalités liées à Midjourney, traduction des invites et améliorations de la génération d'images et des liens de conversation.
-- **Application :** participation à l'amélioration des fonctionnalités de navigation, d'affichage d'images et de formation.
-- **Données :** développement et amélioration des fonctionnalités statistiques, y compris les contributions à l'affichage des graphiques et des données.
+- **AI:** contributions to assistant features, Midjourney-related feature integration, prompt translation, and improvements to image generation and conversation links.
+- **Application:** participation in improvements to navigation, image display and training features.
+- **Data:** development and improvement of statistics features, including contributions to chart and data display.
 
-Environnement : Kotlin, Kotlin Multiplatform, Node.js, Express.js, Socket.IO, MySQL, JavaScript, HTML, PHP, Git, Android Studio et Visual Studio Code.
+Environment: Kotlin, Kotlin Multiplatform, Node.js, Express.js, Socket.IO, MySQL, JavaScript, HTML, PHP, Git, Android Studio and Visual Studio Code.
 
-## Compétences et connaissances actuelles
+## Current skills & knowledge
 
-J'acquiers de l'expérience grâce à mes cours, mes projets et mon stage. Les technologies présentées ci-dessous reflètent des pratiques et des connaissances à différents niveaux, sans pour autant prétendre à une expertise particulière.
+I am building experience through coursework, projects and my internship. The technologies below reflect practice or knowledge at different levels, without claiming expert proficiency.
 
-### IA et données
+### AI & Data
 
 <p>
 <img src="assets/logos/python.svg" width="28" height="28" alt="" /> Python
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/pandas.svg" width="28" height="28" alt="" /> Pandas
 </p>
 
-Analyse, manipulation et traitement des données · SQL · Principes fondamentaux de l'IA · Algorithmes · Structures de données · Programmation orientée objet · Contributions à l'intégration des fonctionnalités d'IA et à la traduction rapide.
+Data analysis, manipulation and processing · SQL · AI fundamentals · Algorithms · Data structures · Object-oriented programming · Contributions to AI feature integration and prompt translation.
 
-### Langues
+### Languages
 
 <p>
 <img src="assets/logos/c.svg" width="28" height="28" alt="" /> C
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/cplusplus.svg" width="28" height="28" alt="" /> C++
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/java.svg" width="28" height="28" alt="" /> Java
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/kotlin.svg" width="28" height="28" alt="" /> Kotlin
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/php.svg" width="28" height="28" alt="" /> PHP
 </p>
 
-Également : Python, JavaScript, TypeScript et SQL. Technologies abordées dans le cadre des cours et des projets ; le niveau de maîtrise varie selon le langage.
+Also: Python, JavaScript, TypeScript and SQL. Technologies encountered through coursework and projects; proficiency varies by language.
 
 ### Frontend
 
 <p>
 <img src="assets/logos/html5.svg" width="28" height="28" alt="" /> HTML5
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/css3.svg" width="28" height="28" alt="" /> CSS3
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/javascript.svg" width="28" height="28" alt="" /> JavaScript
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/react.svg" width="28" height="28" alt="" /> React
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/typescript.svg" width="28" height="28" alt="" /> TypeScript
 </p>
 
-Développement web. React et TypeScript font partie de mes cours actuels.
+Web development. React and TypeScript are part of my current coursework.
 
-### Backend et API
+### Backend & APIs
 
 <p>
 <img src="assets/logos/python.svg" width="28" height="28" alt="" /> Python
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/fastapi.svg" width="28" height="28" alt="" /> FastAPI
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/nodejs.svg" width="28" height="28" alt="" /> Node.js
 </p>
 
-Uvicorn · Express.js · Socket.IO · PHP · API REST · HTTP · JSON · Architecture client-serveur. Je développe actuellement mes compétences en conception d'API avec Python et FastAPI.
+Uvicorn · Express.js · Socket.IO · PHP · REST APIs · HTTP · JSON · Client-server architecture. Currently building my API design knowledge with Python and FastAPI.
 
-### Bases de données
+### Databases
 
 <p>
 <img src="assets/logos/mysql.svg" width="28" height="28" alt="" /> MySQL
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/postgresql.svg" width="28" height="28" alt="" /> PostgreSQL
 </p>
 
-MariaDB · Bases de données relationnelles · Modélisation des données · Requêtes SQL · Jointures · Gestion et manipulation des données.
+MariaDB · Relational databases · Data modelling · SQL queries · Joins · Data management and manipulation.
 
-### Systèmes, serveurs et réseaux
+### Systems, servers & networks
 
 <p>
 <img src="assets/logos/linux.svg" width="28" height="28" alt="" /> Linux
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/windows11.svg" width="28" height="28" alt="" /> Windows
 </p>
 
-Windows Server · Notions de base de l'administration système · Principes fondamentaux des serveurs · Ligne de commande et terminal Linux · Environnements client-serveur.
+Windows Server · System administration basics · Server fundamentals · Command line and Linux terminal · Client-server environments.
 
-**Réseaux et cybersécurité — niveau étudiant :** Cisco, TCP/IP, adressage IP, protocoles réseau, principes fondamentaux des réseaux et de la cybersécurité.
+**Networking & cybersecurity — student level:** Cisco, TCP/IP, IP addressing, network protocols, networking and cybersecurity fundamentals.
 
-### Applications multiplateformes
+### Cross-platform applications
 
 <p>
 <img src="assets/logos/kotlin.svg" width="28" height="28" alt="" /> Kotlin
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/java.svg" width="28" height="28" alt="" /> Java
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/androidstudio.svg" width="28" height="28" alt="" /> Android Studio
 </p>
 
-Kotlin Multiplateforme · Développement d'applications multiplateformes.
+Kotlin Multiplatform · Cross-platform application development.
 
-### Outils
+### Tools
 
 <p>
 <img src="assets/logos/git.svg" width="28" height="28" alt="" /> Git
-·
+&nbsp; · &nbsp;
 <img src="assets/logos/vscode.svg" width="28" height="28" alt="" /> Visual Studio Code
 </p>
 
 GitHub · GitHub Desktop · Android Studio · Unreal Engine · npm.
 
-## Éducation
+## Education
 
-**Campus Ynov Lyon · 2e année, Licence en Intelligence Artificielle et Données · 2026–2027**
+**Ynov Campus Lyon · Year 2, Bachelor's in Artificial Intelligence & Data · 2026–2027**
 
-Cours suivis : Développement backend Python, FastAPI, React, TypeScript, SQL, PostgreSQL, réseaux, cybersécurité, systèmes informatiques, intelligence artificielle et données.
+Coursework: Python Backend, FastAPI, React, TypeScript, SQL, PostgreSQL, networking, cybersecurity, computer systems, artificial intelligence and data.
 
-## Domaines que je souhaite explorer plus en détail
+## Areas I want to explore further
 
-Ce sont des objectifs d'apprentissage et de spécialisation, et non des compétences que je prétends déjà maîtriser.
+These are learning and specialisation goals, not skills I already claim to master.
 
-- **IA et données :** Apprentissage automatique, apprentissage profond, science des données, ingénierie des données, IA générative, IA conversationnelle, agents d'IA et traitement automatique du langage naturel (TALN).
-- **Cloud et DevOps :** AWS, Microsoft Azure, Docker, Kubernetes, Cloud Computing et DevOps.
+- **AI & Data:** Machine Learning, Deep Learning, Data Science, Data Engineering, generative AI, conversational AI, AI agents and Natural Language Processing (NLP).
+- **Cloud & DevOps:** AWS, Microsoft Azure, Docker, Kubernetes, Cloud Computing and DevOps.
 
-## Projet en préparation
+## Project in preparation
 
-**AIVORA** — Projet personnel d'assistant IA conversationnel, vocal, multiplateforme et fonctionnant sous forme d'agent. En cours de développement ; aucune application finalisée n'est revendiquée à ce stade.
+**AIVORA** — A personal project for a conversational, voice-enabled, agentic and cross-platform AI assistant. Currently in preparation; no finished application is claimed at this stage.
 
-*Profil mis à jour en décembre 2026.*
+*Profile updated in December 2026.*

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Asma Mouhli — Artificial Intelligence &amp; Data Student</title><desc id="desc">Étudiante en IA &amp; Data · Construire, comprendre, apprendre</desc>
+<rect width="1200" height="320" rx="24" fill="#F4F8FC"/>
+<g fill="none" stroke="#087F86" stroke-width="2" opacity=".55"><path d="M920 75L1030 46L1120 108L1035 175L1155 245L980 265L920 75L1035 175L980 265M1030 46L1035 175"/>
+<circle cx="920" cy="75" r="8"/><circle cx="1030" cy="46" r="5"/><circle cx="1120" cy="108" r="8"/><circle cx="1035" cy="175" r="12"/><circle cx="1155" cy="245" r="6"/><circle cx="980" cy="265" r="7"/></g>
+<path d="M54 55H112" stroke="#087F86" stroke-width="5"/>
+<g font-family="DejaVu Sans, Arial, sans-serif"><text x="54" y="127" fill="#15324D" font-size="55" font-weight="700">Asma Mouhli</text>
+<text x="56" y="173" fill="#087F86" font-size="26">Artificial Intelligence &amp; Data Student</text>
+<text x="56" y="216" fill="#46627B" font-size="20">Étudiante en IA &amp; Data · Construire, comprendre, apprendre</text>
+<text x="56" y="274" fill="#46627B" font-size="14" letter-spacing="1.5">LYON  /  BACHELOR 2  /  ALTERNANCE : SEPTEMBRE 2027</text></g></svg>
