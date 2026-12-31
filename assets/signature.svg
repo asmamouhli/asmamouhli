@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="196" viewBox="0 0 1280 196" role="img" aria-label="Signature — Asma Mouhli, future ingénieure en Intelligence Artificielle, Ynov Lyon">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1120"/><stop offset="0.55" stop-color="#0C1426"/><stop offset="1" stop-color="#141E3A"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B58AF5"/><stop offset="0.55" stop-color="#7C9BF0"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <radialGradient id="glow" cx="0.1" cy="0.2" r="0.65"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.26"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="0.95" cy="0.85" r="0.6"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.14"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="1278" height="194" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="1278" height="194" rx="24" fill="url(#glow)"/>
+<rect x="1" y="1" width="1278" height="194" rx="24" fill="url(#glow2)"/>
+<rect x="46" y="1" width="1188" height="2.4" fill="url(#edge)" opacity="0.85"/>
+<rect x="1" y="1" width="1278" height="194" rx="24" fill="none" stroke="#233150" stroke-width="1.4"/>
+<g transform="rotate(-20 1090 96)" fill="none" stroke="#B58AF5" stroke-width="1" opacity="0.2">
+  <ellipse cx="1090" cy="96" rx="170" ry="56"/><ellipse cx="1090" cy="96" rx="170" ry="96"/><ellipse cx="1090" cy="96" rx="96" ry="96"/>
+</g>
+<circle cx="1236" cy="40" r="4" fill="#38BDF8" opacity="0.8"/><circle cx="958" cy="140" r="3" fill="#B58AF5" opacity="0.7"/>
+<text x="56" y="116" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="52" fill="#F5F2EC">AM<tspan fill="#B58AF5">.</tspan></text>
+<line x1="188" y1="52" x2="188" y2="146" stroke="#2A3757" stroke-width="1.2"/>
+<text x="216" y="92" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="38" fill="#F5F2EC">Asma Mouhli</text>
+<text x="216" y="121" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#C6D1E6">Future ingénieure en Intelligence Artificielle — Ynov Lyon</text>
+<text x="216" y="146" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8F9FBC">IA · Data Science · Machine Learning · IA générative · Data Analytics</text>
+<text x="1222" y="90" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" fill="#E6DDF8">Des systèmes d’IA fiables,</text>
+<text x="1222" y="116" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" fill="#E6DDF8">utiles et bien conçus.</text>
+<text x="1222" y="146" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#B58AF5">github.com/asmamouhli</text>
+</svg>
