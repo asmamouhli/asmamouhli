@@ -75,7 +75,8 @@ async function getLanguages(repos) {
   const totals = new Map();
   let bytes = 0;
   for (const r of repos) {
-    if (!r || r.fork) continue;
+    // Exclut les forks et le dépôt de profil (qui ne contient que ce script, pas du code de projet).
+    if (!r || r.fork || r.name.toLowerCase() === USER.toLowerCase()) continue;
     try {
       const langs = await githubJson(`https://api.github.com/repos/${USER}/${r.name}/languages`);
       for (const [name, count] of Object.entries(langs || {})) {
