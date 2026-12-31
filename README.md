@@ -5,22 +5,20 @@
 
 <p align="center">
   <img src="assets/badges/availability.svg" height="36" alt="Disponible pour une alternance à partir de septembre 2027">
-  &nbsp;&nbsp;<img src="assets/badges/location.svg" height="36" alt="Saint-Étienne · Lyon · Île-de-France">
+  &nbsp;&nbsp;<img src="assets/badges/degree.svg" height="36" alt="Bachelor IA &amp; Data · Ynov Lyon">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## <img src="assets/icons/about.svg" width="24" height="24" alt=""> À propos
 
-Je suis **étudiante en Bachelor 2 Intelligence Artificielle & Data à Ynov Lyon** et je me destine au métier d’**ingénieure en intelligence artificielle**. Les mathématiques et l’informatique sont le socle de ma formation : licence Mathématiques & Informatique à l’université de Béjaïa, puis licence Informatique à l’université Jean Monnet de Saint-Étienne, avant de rejoindre Ynov Lyon pour me spécialiser en IA et en data.
+Je veux être **ingénieure en intelligence artificielle** — et je me donne les moyens de le devenir, du terrain de jeu à la ligne de code près.
 
-J’apprends en construisant : un adversaire de jeu fondé sur Minimax et l’élagage alpha-bêta, une chaîne complète de prédiction sportive avec son tableau de bord Streamlit, une plateforme de réservation full stack. En stage chez idIA Tech, je travaille sur un assistant IA intégré à une application professionnelle, des fonctionnalités d’IA générative et le suivi statistique de l’usage de l’IA. Chaque projet me fait progresser sur le lien entre théorie, données et produit utilisable.
+Ce qui m’anime : comprendre une question, dénicher l’information dans les données, puis transformer cette compréhension en un système qui aide vraiment quelqu’un. Machine Learning, Data Science, IA générative, Data Analytics : j’aime autant préparer les données que concevoir le modèle ou soigner l’interface qui le rend utilisable.
 
-Curieuse et organisée, je m’intéresse autant à la préparation des données qu’aux algorithmes, à la qualité du code et à l’expérience de l’utilisateur. **Mon ambition :** intégrer une équipe IA & Data exigeante en alternance dès septembre 2027 et contribuer à des systèmes d’intelligence artificielle fiables, utiles et bien conçus. À côté du code : le dessin, les voyages et les langues.
+Je crois aux systèmes qui prouvent leur valeur. Un modèle ne me convainc que s’il est évalué ; une fonctionnalité, que si elle est testée. J’apprends vite, je documente ce que je fais, et je préfère livrer un produit clair qu’un prototype brillant mais incomplet.
 
-- **Formation** — Bachelor 2 IA & Data, Ynov Lyon (2026–2027)
-- **Expérience** — Développeuse IA & Full Stack en stage, idIA Tech (nov. 2026 – janv. 2027)
-- **Langues** — Français (C2) · Arabe · Anglais (en progression)
+**Mon ambition :** rejoindre une équipe IA & Data en alternance à partir de septembre 2027 et construire des systèmes fiables, utiles et bien conçus. Derrière le code, il y a le dessin, les voyages et les langues — trois façons de faire dialoguer la création, la curiosité et les gens.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -40,41 +38,44 @@ Je recherche une alternance à partir de **septembre 2027** pour intégrer le Ba
 
 ## <img src="assets/icons/experience.svg" width="24" height="24" alt=""> Expérience
 
-**Développeuse IA & Full Stack — stage** · idIA Tech SAS  
-Lyon, France (télétravail) · *1er novembre 2026 – 31 janvier 2027 · en cours*
+### idIA Tech — Développeuse IA & Full Stack en stage
+
+**Lyon, France (télétravail)** · *1er novembre 2026 – 31 janvier 2027 · en cours*
 
 Depuis novembre 2026, je suis en stage au sein de l’équipe produit d’**idIA Tech**, éditeur d’une application multiplateforme de production de films d’animation augmentée par l’intelligence artificielle. J’interviens de l’interface jusqu’à la base de données, sur des fonctionnalités utilisées au quotidien.
 
-| Axe | Réalisations |
-| :-- | :-- |
-| **IA conversationnelle** | Assistant intégré à la messagerie de l’application : recherche dans la bibliothèque interne et la base de données, analyse des questions et réponses contextualisées. |
-| **IA générative** | Intégration de l’API OpenAI, conception et optimisation de prompts, génération d’images avec Midjourney, détourage automatique, amélioration d’images et de vidéos (modèles externes et workflows ComfyUI). |
-| **Data Analytics** | Requêtes et migrations SQL (MySQL, MariaDB) ; module de statistiques avec filtres par jour, semaine, mois et période personnalisée ; suivi des coûts d’utilisation de l’IA. |
-| **Développement Full Stack** | Interfaces Kotlin Multiplatform (Android et Desktop), backend Node.js / Express, API REST et Socket.IO ; évolution des modules de traduction, de formation et de bibliothèque. |
-| **Sécurité applicative** | Contrôle des rôles et des permissions, protection des contenus confidentiels sur mobile. |
-| **Qualité logicielle** | Tests unitaires et d’intégration, débogage et suivi des régressions, travail collaboratif avec Git/GitHub (branches, fusions) et points d’avancement réguliers. |
+- **IA conversationnelle** — Assistant intégré à la messagerie de l’application : recherche dans la bibliothèque interne et la base de données, analyse des questions et réponses contextualisées.
+- **IA générative** — Intégration de l’API OpenAI, conception et optimisation de prompts, génération d’images avec Midjourney, détourage automatique, amélioration d’images et de vidéos (modèles externes et workflows ComfyUI).
+- **Data Analytics** — Requêtes et migrations SQL (MySQL, MariaDB) ; module de statistiques avec filtres par jour, semaine, mois et période personnalisée ; suivi des coûts d’utilisation de l’IA.
+- **Développement Full Stack** — Interfaces Kotlin Multiplatform (Android et Desktop), backend Node.js / Express, API REST et Socket.IO ; évolution des modules de traduction, de formation et de bibliothèque.
+- **Sécurité applicative** — Contrôle des rôles et des permissions, protection des contenus confidentiels sur mobile.
+- **Qualité logicielle** — Tests unitaires et d’intégration, débogage et suivi des régressions, travail collaboratif avec Git/GitHub (branches, fusions) et points d’avancement réguliers.
 
-<sub>Stack : Kotlin · Kotlin Multiplatform · Node.js · Express.js · API REST · Socket.IO · API OpenAI · Midjourney · ComfyUI · MySQL · MariaDB · Git · Android Studio · VS Code</sub>
+<p><sub>Stack : Kotlin · Kotlin Multiplatform · Node.js · Express.js · API REST · Socket.IO · API OpenAI · Midjourney · ComfyUI · MySQL · MariaDB · Git · Android Studio · VS Code</sub></p>
 
 ### Expériences complémentaires
 
-| Période | Expérience |
-| :-- | :-- |
-| Mai 2025 – Oct. 2026 | **Agente de prestation hôtelière (APH)** — Hôpital du Gier, EHPAD Antoine Pinay · Saint-Chamond<br><sub>Accompagnement des résidents, aide aux équipes soignantes, restauration collective et protocoles d’hygiène hospitalière. Formations : premiers secours, sécurité incendie, hygiène alimentaire.</sub> |
-| Déc. 2024 – Avr. 2025 | **Vendeuse polyvalente** — Boulangerie El Amir<br><sub>Accueil, conseil des clients et encaissement.</sub> |
-| 2023 – 2024 | **Restauration et service en salle** — Restaurant Marrakech (Lyon), Le Kasbah (Vénissieux), McDonald’s (Saint-Étienne)<br><sub>Accueil, prise de commandes, service et travail en équipe en période de forte affluence.</sub> |
+**Agente de prestation hôtelière (APH)** · Hôpital du Gier — EHPAD Antoine Pinay, Saint-Chamond  
+*Mai 2025 – octobre 2026*  
+Accompagnement des résidents, aide aux équipes soignantes, restauration collective et protocoles d’hygiène hospitalière. Formations : premiers secours, sécurité incendie, hygiène alimentaire.
+
+**Vendeuse polyvalente** · Boulangerie El Amir  
+*Décembre 2024 – avril 2025*  
+Accueil, conseil des clients et encaissement.
+
+**Restauration et service en salle** · Restaurant Marrakech (Lyon), Le Kasbah (Vénissieux), McDonald’s (Saint-Étienne)  
+*2023 – 2024*  
+Accueil, prise de commandes, service et travail en équipe en période de forte affluence.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## <img src="assets/icons/education.svg" width="24" height="24" alt=""> Formation
 
-| Année | Formation | Établissement |
-| :-- | :-- | :-- |
-| **2027–2028** *(objectif)* | Bachelor 3 — IA & Data, en alternance | Ynov Lyon |
-| **2026–2027** | Bachelor 2 — Intelligence Artificielle & Data | Ynov Lyon |
-| **2024–2025** | Licence 1 Informatique | Université Jean Monnet, Saint-Étienne |
-| **2021–2024** | Licence Mathématiques & Informatique | Université de Béjaïa, Algérie |
-| **2021** | Baccalauréat scientifique — mention Très bien | Lycée des Martyrs Zennache, Béjaïa, Algérie |
+<img src="assets/badges/year-2027-2028.svg" alt="2027–2028"> <sub>(objectif)</sub> **Bachelor 3 — IA & Data, en alternance** · Ynov Lyon  
+<img src="assets/badges/year-2026-2027.svg" alt="2026–2027"> **Bachelor 2 — Intelligence Artificielle & Data** · Ynov Lyon  
+<img src="assets/badges/year-2024-2025.svg" alt="2024–2025"> **Licence 1 Informatique** · Université Jean Monnet, Saint-Étienne  
+<img src="assets/badges/year-2021-2024.svg" alt="2021–2024"> **Licence Mathématiques & Informatique** · Université de Béjaïa, Algérie  
+<img src="assets/badges/year-2021.svg" alt="2021"> **Baccalauréat scientifique — mention Très bien** · Lycée des Martyrs Zennache, Béjaïa, Algérie
 
 *Socle scientifique et technique :* mathématiques, algorithmique et programmation, structures de données, bases de données et réseaux. *Spécialisation IA & Data à Ynov Lyon :* Python pour la data (Pandas, NumPy, scikit-learn), Machine Learning et IA générative, Data Analytics, SQL & PostgreSQL, FastAPI, React, TypeScript, C, Java et Kotlin.
 
@@ -84,22 +85,44 @@ Depuis novembre 2026, je suis en stage au sein de l’équipe produit d’**idIA
 
 ### Cœur IA & Data
 
-| Python | SQL | Pandas | NumPy | scikit-learn | Matplotlib | Seaborn |
-| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| <img src="assets/logos/python.svg" width="52" height="52" alt="Python"> | <img src="assets/logos/sql.svg" width="52" height="52" alt="SQL"> | <img src="assets/logos/pandas.svg" width="52" height="52" alt="Pandas"> | <img src="assets/logos/numpy.svg" width="52" height="52" alt="NumPy"> | <img src="assets/logos/scikitlearn.svg" width="52" height="52" alt="scikit-learn"> | <img src="assets/logos/matplotlib.svg" width="52" height="52" alt="Matplotlib"> | <img src="assets/logos/seaborn.svg" width="52" height="52" alt="Seaborn"> |
-| <sub>Langage principal</sub> | <sub>Bases de données</sub> | <sub>Manipulation</sub> | <sub>Calcul numérique</sub> | <sub>Modélisation ML</sub> | <sub>Visualisation</sub> | <sub>Visualisation</sub> |
+<p align="center">
+  <img src="assets/logos/python.svg" width="56" height="56" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;<img src="assets/logos/sql.svg" width="56" height="56" alt="SQL" title="SQL">&nbsp;&nbsp;&nbsp;<img src="assets/logos/pandas.svg" width="56" height="56" alt="Pandas" title="Pandas">&nbsp;&nbsp;&nbsp;<img src="assets/logos/numpy.svg" width="56" height="56" alt="NumPy" title="NumPy">&nbsp;&nbsp;&nbsp;<img src="assets/logos/scikitlearn.svg" width="56" height="56" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp;&nbsp;<img src="assets/logos/matplotlib.svg" width="56" height="56" alt="Matplotlib" title="Matplotlib">&nbsp;&nbsp;&nbsp;<img src="assets/logos/seaborn.svg" width="56" height="56" alt="Seaborn" title="Seaborn">
+</p>
+<p align="center">
+  <b>Python</b> <sub>Langage principal</sub> &nbsp;·&nbsp; <b>SQL</b> <sub>Bases de données</sub> &nbsp;·&nbsp; <b>Pandas</b> <sub>Manipulation</sub> &nbsp;·&nbsp; <b>NumPy</b> <sub>Calcul numérique</sub><br><b>scikit-learn</b> <sub>Modélisation ML</sub> &nbsp;·&nbsp; <b>Matplotlib</b> <sub>Visualisation</sub> &nbsp;·&nbsp; <b>Seaborn</b> <sub>Visualisation</sub>
+</p>
 
 ### Par domaine
 
-| **Intelligence artificielle & IA générative** | **Machine Learning & Data Science** |
-| :-- | :-- |
-| <img src="assets/logos/python.svg" width="24" height="24" alt="Python" title="Python"> <img src="assets/logos/jupyter.svg" width="24" height="24" alt="Jupyter" title="Jupyter"><br>Prompt engineering · API OpenAI · Midjourney · ComfyUI · NLP · IA conversationnelle<br>*En cours :* agents IA, RAG, applications LLM | <img src="assets/logos/scikitlearn.svg" width="24" height="24" alt="scikit-learn" title="scikit-learn"> <img src="assets/logos/pandas.svg" width="24" height="24" alt="Pandas" title="Pandas"> <img src="assets/logos/numpy.svg" width="24" height="24" alt="NumPy" title="NumPy"> <img src="assets/logos/streamlit.svg" width="24" height="24" alt="Streamlit" title="Streamlit"><br>scikit-learn · Pandas · NumPy · Matplotlib · Seaborn · préparation des données · évaluation de modèles · tableaux de bord Streamlit<br>*En cours :* Deep Learning — TensorFlow, Keras, PyTorch |
-| **Data Analytics & bases de données** | **Développement Full Stack** |
-| <img src="assets/logos/mysql.svg" width="24" height="24" alt="MySQL" title="MySQL"> <img src="assets/logos/postgresql.svg" width="24" height="24" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/logos/sqlite.svg" width="24" height="24" alt="SQLite" title="SQLite"><br>SQL · MySQL · MariaDB · PostgreSQL · SQLite · modélisation relationnelle · requêtes et jointures · statistiques et suivi de coûts<br>*En cours :* Data Engineering, Docker | <img src="assets/logos/html5.svg" width="24" height="24" alt="HTML5" title="HTML5"> <img src="assets/logos/css3.svg" width="24" height="24" alt="CSS3" title="CSS3"> <img src="assets/logos/javascript.svg" width="24" height="24" alt="JavaScript" title="JavaScript"> <img src="assets/logos/nodejs.svg" width="24" height="24" alt="Node.js" title="Node.js"> <img src="assets/logos/php.svg" width="24" height="24" alt="PHP" title="PHP"><br>Node.js · Express.js · API REST · Socket.IO · HTML5 · CSS3 · JavaScript · PHP<br>*En cours :* React, TypeScript, FastAPI |
-| **Logiciel & multiplateforme** | **Outils, systèmes & réseaux** |
-| <img src="assets/logos/kotlin.svg" width="24" height="24" alt="Kotlin" title="Kotlin"> <img src="assets/logos/androidstudio.svg" width="24" height="24" alt="Android Studio" title="Android Studio"> <img src="assets/logos/java.svg" width="24" height="24" alt="Java" title="Java"> <img src="assets/logos/c.svg" width="24" height="24" alt="C" title="C"> <img src="assets/logos/cplusplus.svg" width="24" height="24" alt="C++" title="C++"> <img src="assets/logos/unrealengine.svg" width="24" height="24" alt="Unreal Engine" title="Unreal Engine"><br>Kotlin Multiplatform (Android & Desktop) · Android Studio · Java (POO) · C · C++ · Unreal Engine 5 (Blueprints) | <img src="assets/logos/git.svg" width="24" height="24" alt="Git" title="Git"> <img src="assets/logos/linux.svg" width="24" height="24" alt="Linux" title="Linux"> <img src="assets/logos/vscode.svg" width="24" height="24" alt="VS Code" title="VS Code"> <img src="assets/logos/windows11.svg" width="24" height="24" alt="Windows" title="Windows"><br>Git & GitHub · Linux / Ubuntu · VS Code · Jupyter · Windows · TCP/IP · VLAN · routage et commutation · Cisco Packet Tracer |
+**<img src="assets/icons/dom-ia.svg" width="22" height="22" alt=""> Intelligence artificielle & IA générative**  
+<img src="assets/logos/python.svg" width="32" height="32" alt="Python" title="Python"> <img src="assets/logos/jupyter.svg" width="32" height="32" alt="Jupyter" title="Jupyter">  
+Prompt engineering · API OpenAI · Midjourney · ComfyUI · NLP · IA conversationnelle  
+<img src="assets/badges/learning.svg" alt="En cours"> agents IA, RAG, applications LLM
 
-*Les mentions « En cours » désignent des technologies en apprentissage actif, pas encore présentées comme acquises.*
+**<img src="assets/icons/dom-ml.svg" width="22" height="22" alt=""> Machine Learning & Data Science**  
+<img src="assets/logos/scikitlearn.svg" width="32" height="32" alt="scikit-learn" title="scikit-learn"> <img src="assets/logos/pandas.svg" width="32" height="32" alt="Pandas" title="Pandas"> <img src="assets/logos/numpy.svg" width="32" height="32" alt="NumPy" title="NumPy"> <img src="assets/logos/streamlit.svg" width="32" height="32" alt="Streamlit" title="Streamlit">  
+scikit-learn · Pandas · NumPy · Matplotlib · Seaborn · préparation des données · évaluation de modèles · tableaux de bord Streamlit  
+<img src="assets/badges/learning.svg" alt="En cours"> Deep Learning — TensorFlow, Keras, PyTorch
+
+**<img src="assets/icons/dom-data.svg" width="22" height="22" alt=""> Data Analytics & bases de données**  
+<img src="assets/logos/mysql.svg" width="32" height="32" alt="MySQL" title="MySQL"> <img src="assets/logos/postgresql.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/logos/sqlite.svg" width="32" height="32" alt="SQLite" title="SQLite">  
+SQL · MySQL · MariaDB · PostgreSQL · SQLite · modélisation relationnelle · requêtes et jointures · statistiques et suivi de coûts  
+<img src="assets/badges/learning.svg" alt="En cours"> Data Engineering, Docker
+
+**<img src="assets/icons/dom-fullstack.svg" width="22" height="22" alt=""> Développement Full Stack**  
+<img src="assets/logos/html5.svg" width="32" height="32" alt="HTML5" title="HTML5"> <img src="assets/logos/css3.svg" width="32" height="32" alt="CSS3" title="CSS3"> <img src="assets/logos/javascript.svg" width="32" height="32" alt="JavaScript" title="JavaScript"> <img src="assets/logos/nodejs.svg" width="32" height="32" alt="Node.js" title="Node.js"> <img src="assets/logos/php.svg" width="32" height="32" alt="PHP" title="PHP">  
+Node.js · Express.js · API REST · Socket.IO · HTML5 · CSS3 · JavaScript · PHP  
+<img src="assets/badges/learning.svg" alt="En cours"> React, TypeScript, FastAPI
+
+**<img src="assets/icons/dom-software.svg" width="22" height="22" alt=""> Logiciel & multiplateforme**  
+<img src="assets/logos/kotlin.svg" width="32" height="32" alt="Kotlin" title="Kotlin"> <img src="assets/logos/androidstudio.svg" width="32" height="32" alt="Android Studio" title="Android Studio"> <img src="assets/logos/java.svg" width="32" height="32" alt="Java" title="Java"> <img src="assets/logos/c.svg" width="32" height="32" alt="C" title="C"> <img src="assets/logos/cplusplus.svg" width="32" height="32" alt="C++" title="C++"> <img src="assets/logos/unrealengine.svg" width="32" height="32" alt="Unreal Engine" title="Unreal Engine">  
+Kotlin Multiplatform (Android & Desktop) · Android Studio · Java (POO) · C · C++ · Unreal Engine 5 (Blueprints)
+
+**<img src="assets/icons/dom-tools.svg" width="22" height="22" alt=""> Outils, systèmes & réseaux**  
+<img src="assets/logos/git.svg" width="32" height="32" alt="Git" title="Git"> <img src="assets/logos/linux.svg" width="32" height="32" alt="Linux" title="Linux"> <img src="assets/logos/vscode.svg" width="32" height="32" alt="VS Code" title="VS Code"> <img src="assets/logos/windows11.svg" width="32" height="32" alt="Windows" title="Windows">  
+Git & GitHub · Linux / Ubuntu · VS Code · Jupyter · Windows · TCP/IP · VLAN · routage et commutation · Cisco Packet Tracer
+
+<sub>Le badge « En cours » signale une technologie en apprentissage actif, pas encore présentée comme acquise.</sub>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -135,40 +158,52 @@ Deux produits d’IA que je conçois de A à Z : cadrage du besoin, cas d’usag
 
 ### Autres réalisations
 
-Onze projets complémentaires, tous réalisés :
+Onze projets complémentaires, tous réalisés.
 
-| Domaine | Projets |
-| :-- | :-- |
-| **Algorithmique & jeux**<br><sub>C, Java, Python</sub> | **2048** et **Tetris** (C, MLV) · **Jeu de plateforme 2D** (C, MLV) · **Snake chronométré**, **Space Invaders**, **Breakout Pro** (Java) · **Rock Paper Scissors** (Python) |
-| **Logiciel & données**<br><sub>C++, C, Java</sub> | **Gestion d’un musée** (C++ : œuvres, fiches, sauvegarde sur fichiers) · **Système bancaire** (C & Java : comptes, opérations, contrôle d’accès) |
-| **Web**<br><sub>HTML, CSS, JavaScript</sub> | **Site Dark Souls** (univers, gameplay, personnages) · **Site d’une équipe de football** (club, effectif, résultats) |
+**Algorithmique & jeux**
+
+<img src="assets/icons/mini-2048.svg" width="28" height="28" alt=""> **2048** <sub>· C, MLV</sub>  
+<img src="assets/icons/mini-tetris.svg" width="28" height="28" alt=""> **Tetris** <sub>· C, MLV</sub>  
+<img src="assets/icons/mini-platformer.svg" width="28" height="28" alt=""> **Jeu de plateforme 2D** <sub>· C, MLV</sub>  
+<img src="assets/icons/mini-snake.svg" width="28" height="28" alt=""> **Snake chronométré** <sub>· Java</sub>  
+<img src="assets/icons/mini-invaders.svg" width="28" height="28" alt=""> **Space Invaders** <sub>· Java</sub>  
+<img src="assets/icons/mini-breakout.svg" width="28" height="28" alt=""> **Breakout Pro** <sub>· Java</sub>  
+<img src="assets/icons/mini-rps.svg" width="28" height="28" alt=""> **Rock Paper Scissors** <sub>· Python</sub>
+
+**Logiciel & données**
+
+<img src="assets/icons/mini-musee.svg" width="28" height="28" alt=""> **Gestion d’un musée** — œuvres, fiches, sauvegarde sur fichiers <sub>· C++</sub>  
+<img src="assets/icons/mini-banque.svg" width="28" height="28" alt=""> **Système bancaire** — comptes, opérations, contrôle d’accès <sub>· C, Java</sub>
+
+**Web**
+
+<img src="assets/icons/mini-darksouls.svg" width="28" height="28" alt=""> **Site Dark Souls** — univers, gameplay, personnages <sub>· HTML, CSS, JavaScript</sub>  
+<img src="assets/icons/mini-football.svg" width="28" height="28" alt=""> **Site d’une équipe de football** — club, effectif, résultats <sub>· HTML, CSS, JavaScript</sub>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## <img src="assets/icons/stats.svg" width="24" height="24" alt=""> Activité GitHub
 
-Mes statistiques publiques GitHub, générées dans ce dépôt par un script et actualisées automatiquement par GitHub Actions. Aucun service externe n’est chargé pour les afficher.
+Mes statistiques publiques GitHub, générées dans ce dépôt par un script et actualisées automatiquement chaque jour par GitHub Actions. Aucun service externe n’est chargé pour les afficher.
 
 <p align="center">
   <img src="assets/stats/overview-fr.svg" width="100%" alt="Activité GitHub publique : contributions sur 12 mois, jours actifs, plus longue série, dépôts publics">
 </p>
 <p align="center">
   <img src="assets/stats/calendar-fr.svg" width="100%" alt="Calendrier des contributions GitHub sur 12 mois">
-</p>
+</p><!-- stats:languages:start -->
+<!-- stats:languages:end -->
 
-<sub>Seuls les dépôts publics sont comptés ; les cartes évolueront avec mes publications.</sub>
+<sub>Seuls les dépôts publics sont comptés. La carte des langages apparaît automatiquement dès qu’un dépôt public contient du code.</sub>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## <img src="assets/icons/contact.svg" width="24" height="24" alt=""> Contact
 
-Vous cherchez une alternante en IA & Data, vous avez une question ou une idée de collaboration ? Le plus simple est de me contacter sur LinkedIn.
+Une question, une idée de collaboration ou une opportunité d’alternance ? Le plus simple est de m’écrire sur LinkedIn.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/asma-mouhli-b3ba1b2a5/"><img src="assets/badges/linkedin.svg" height="38" alt="Profil LinkedIn"></a>
-  <br>
-  <img src="assets/badges/github.svg" height="38" alt="GitHub — asmamouhli">
-  &nbsp;<img src="assets/badges/location.svg" height="38" alt="Saint-Étienne · Lyon · Île-de-France">
+  <a href="https://www.linkedin.com/in/asma-mouhli-b3ba1b2a5/"><img src="assets/badges/linkedin.svg" height="38" alt="LinkedIn"></a>
 </p>
 
 <p align="center">

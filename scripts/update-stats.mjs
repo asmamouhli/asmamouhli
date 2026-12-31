@@ -249,7 +249,29 @@ async function main() {
     await fs.rm(langFile, { force: true });
     console.log('No public language data yet: languages card not generated.');
   }
+  // Insère ou retire automatiquement la carte des langages dans le README
+  await updateReadmeLanguages(langs);
   console.log(`Stats updated: ${stats.total} contributions (12 mo), ${stats.active} active days, longest streak ${stats.longest}, ${stats.repos} public repos.`);
+}
+
+// Met à jour le bloc situé entre <!-- stats:languages:start --> et <!-- stats:languages:end -->.
+async function updateReadmeLanguages(langs) {
+  const readmeFile = path.join(ROOT, 'README.md');
+  let md;
+  try { md = await fs.readFile(readmeFile, 'utf8'); } catch { return; }
+  const start = '<!-- stats:languages:start -->';
+  const end = '<!-- stats:languages:end -->';
+  const i = md.indexOf(start);
+  const j = md.indexOf(end);
+  if (i === -1 || j === -1 || j < i) return;
+  const block = langs.length
+    ? `\n<p align="center">\n  <img src="assets/stats/languages-fr.svg" width="100%" alt="Répartition des langages dans mes dépôts publics">\n</p>\n`
+    : '\n';
+  const next = md.slice(0, i + start.length) + block + md.slice(j);
+  if (next !== md) {
+    await fs.writeFile(readmeFile, next, 'utf8');
+    console.log('README.md: languages block updated.');
+  }
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
