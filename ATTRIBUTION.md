@@ -20,11 +20,9 @@ d'Asma Mouhli, redimensionnés et compressés pour le README.
 ## Logos technologiques (Devicon)
 
 Les logos de technologies proviennent de [Devicon, version 2.17.0](https://github.com/devicons/devicon/tree/v2.17.0),
-via jsDelivr et les ressources du portfolio. Les fichiers sont utilisés sans recoloration,
-à une exception près :
-
-- `assets/logos/unrealengine.svg` : teinte claire (`#E8EEF9`) remplacée par un gris-bleu
-  intermédiaire (`#93A0BC`) pour rester lisible sur fond clair et sur fond sombre.
+via jsDelivr et les ressources du portfolio. Les fichiers sont utilisés dans leur couleur d’origine.
+Les logos sont placés dans un petit cartouche clair à l’intérieur des pastilles et des cartes,
+ce qui garantit leur lisibilité sur les thèmes clair et sombre de GitHub.
 
 Matplotlib (`assets/logos/matplotlib.svg`) a été ajouté depuis Devicon v2.17.0.
 
